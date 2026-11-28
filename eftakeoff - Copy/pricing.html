@@ -8,19 +8,21 @@
 <meta name="description" content="Clear pricing for mental health counseling and executive function coaching in Shenzhen and online. Counseling for adults, coaching for adults, university students, and teens.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261128-transparent">
+<link rel="stylesheet" href="styles.css?v=20261128-accessibility">
+<script src="accessibility.js?v=20261128-accessibility" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
-<nav>
+<nav aria-label="Main navigation">
   <a href="/" class="nav-logo"><img src="logo-horizontal.png" width="2172" height="724" alt="EF TakeOff Coaching &amp; Counseling"></a>
-  <button class="hamburger" id="hamburger" aria-label="Open menu">
+  <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links" id="nav-links">
     <li><a href="/counseling">Counseling</a></li>
     <li><a href="/services">Coaching</a></li>
-    <li><a href="/pricing" class="active-page">Pricing</a></li>
+    <li><a href="/pricing" class="active-page" aria-current="page">Pricing</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/speaking">Speaking</a></li>
     <li><a href="/resources">Free Resources</a></li>
@@ -30,6 +32,8 @@
     <li><a href="/#contact" class="nav-cta">Free Consultation</a></li>
   </ul>
 </nav>
+
+<main id="main-content" tabindex="-1">
 
 <div class="page-header">
   <div class="page-header-label">Pricing</div>
@@ -44,29 +48,30 @@
 <h2>Counseling for adults</h2>
 <div class="overview-price"><span class="curr-val" data-cny="800" data-usd="115" data-hkd="925" data-eur="105">&yen;800</span> <small>per 50-minute session</small></div>
 <p>Pay per session, with no package or minimum commitment. For anxiety, low mood, perfectionism, burnout, and life transitions.</p>
-<button class="overview-link" onclick="jumpToPanel('counseling')">See counseling details &darr;</button>
+<a class="overview-link" href="#panel-counseling" data-jump-panel="counseling">See counseling details &darr;</a>
 </div>
 <div class="overview-card">
 <div class="overview-label">Executive Function &amp; ADHD Coaching</div>
 <h2>Coaching for adults, students &amp; teens</h2>
 <div class="overview-price"><small>from</small> <span class="curr-val" data-cny="800" data-usd="115" data-hkd="925" data-eur="105">&yen;800</span> <small>per session or package</small></div>
 <p>Single strategy sessions, monthly coaching, and structured programs for building the systems and skills that keep life running.</p>
-<button class="overview-link" onclick="jumpToPanel('adults')">See coaching options &darr;</button>
+<a class="overview-link" href="#panel-adults" data-jump-panel="adults">See coaching options &darr;</a>
 </div>
 </div>
-<div class="pricing-tabs" id="currency-tabs">
-<button class="pricing-tab currency-tab active" onclick="setCurrency('cny',this)">RMB &yen;</button>
-<button class="pricing-tab currency-tab" onclick="setCurrency('usd',this)">USD $</button>
-<button class="pricing-tab currency-tab" onclick="setCurrency('hkd',this)">HKD HK$</button>
-<button class="pricing-tab currency-tab" onclick="setCurrency('eur',this)">EUR &euro;</button>
+<div class="pricing-tabs" id="currency-tabs" role="group" aria-label="Display currency">
+<button class="pricing-tab currency-tab active" type="button" data-currency="cny" aria-pressed="true">RMB &yen;</button>
+<button class="pricing-tab currency-tab" type="button" data-currency="usd" aria-pressed="false">USD $</button>
+<button class="pricing-tab currency-tab" type="button" data-currency="hkd" aria-pressed="false">HKD HK$</button>
+<button class="pricing-tab currency-tab" type="button" data-currency="eur" aria-pressed="false">EUR &euro;</button>
 </div>
 <p style="font-size:0.75rem;color:var(--mid);margin-top:-1rem;margin-bottom:1.5rem;">Billed in RMB. Other currencies are approximate.</p>
-<div class="pricing-tabs" id="service-tabs">
-<button class="pricing-tab service-tab tab-counseling active" data-panel="counseling" onclick="showPricing('counseling',this)">Counseling</button>
-<button class="pricing-tab service-tab" data-panel="adults" onclick="showPricing('adults',this)">Coaching: Adults</button>
-<button class="pricing-tab service-tab" data-panel="students" onclick="showPricing('students',this)">Coaching: Teens &amp; Students</button>
+<div class="pricing-tabs" id="service-tabs" role="tablist" aria-label="Service pricing">
+<button class="pricing-tab service-tab tab-counseling active" data-panel="counseling" type="button" role="tab" id="tab-counseling" aria-controls="panel-counseling" aria-selected="true" tabindex="0">Counseling</button>
+<button class="pricing-tab service-tab" data-panel="adults" type="button" role="tab" id="tab-adults" aria-controls="panel-adults" aria-selected="false" tabindex="-1">Coaching: Adults</button>
+<button class="pricing-tab service-tab" data-panel="students" type="button" role="tab" id="tab-students" aria-controls="panel-students" aria-selected="false" tabindex="-1">Coaching: Teens &amp; Students</button>
 </div>
-<div class="pricing-panel" id="panel-adults">
+<div class="pricing-panel" id="panel-adults" role="tabpanel" aria-labelledby="tab-adults" tabindex="0">
+<h2 class="sr-only">Coaching for adults</h2>
 <div class="pricing-grid">
 <div class="price-cards">
 <div class="price-card">
@@ -122,7 +127,8 @@
 </div>
 </div>
 </div>
-<div class="pricing-panel" id="panel-students">
+<div class="pricing-panel" id="panel-students" role="tabpanel" aria-labelledby="tab-students" tabindex="0">
+<h2 class="sr-only">Coaching for teens and students</h2>
 <div class="pricing-grid">
 <div class="price-cards">
 <div class="price-card">
@@ -160,7 +166,8 @@
 </div>
 </div>
 </div>
-<div class="pricing-panel active" id="panel-counseling">
+<div class="pricing-panel active" id="panel-counseling" role="tabpanel" aria-labelledby="tab-counseling" tabindex="0">
+<h2 class="sr-only">Counseling</h2>
 <div class="pricing-grid">
 <div class="price-cards">
 <div class="price-card">
@@ -190,6 +197,8 @@
   <a href="/#contact" class="btn-primary">Book a free 30-min call &rarr;</a>
 </div>
 
+</main>
+
 <footer>
   <div>
     <img src="logo-horizontal-dark.png" width="2172" height="724" alt="EF TakeOff Coaching &amp; Counseling" class="footer-logo">
@@ -204,54 +213,26 @@
       <a href="https://www.linkedin.com/in/courtney-gumson" target="_blank">LinkedIn &rarr;</a>
     </div>
   </div>
-</footer>
-
+<div class="quick-contact-actions" aria-label="Quick contact">
 <div class="wechat-float-wrap">
-  <div class="wechat-float-popup" id="wechatPopup">
+  <button class="wechat-float" type="button" aria-expanded="false" aria-controls="wechatPopup" aria-label="WeChat QR Code">
+    <span class="whatsapp-tooltip" aria-hidden="true">WeChat QR</span>
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8.5 10.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM12 2C6.477 2 2 6.253 2 11.5c0 2.7 1.18 5.133 3.07 6.85L4 22l4.45-2.225C9.55 20.25 10.75 20.5 12 20.5c5.523 0 10-4.253 10-9.5S17.523 2 12 2zm-5.5 13.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>
+  </button>
+  <div class="wechat-float-popup" id="wechatPopup" role="group" aria-label="Add Courtney on WeChat"><button type="button" class="popup-close">Close</button>
     <img src="wechat-qr.png" alt="WeChat QR Code">
     <p>Scan to add me<br><strong>WeChat: CourtGum</strong></p>
   </div>
-  <button class="wechat-float" onclick="toggleWechat()" aria-label="WeChat QR Code">
-    <span class="whatsapp-tooltip">WeChat QR</span>
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8.5 10.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm5 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM12 2C6.477 2 2 6.253 2 11.5c0 2.7 1.18 5.133 3.07 6.85L4 22l4.45-2.225C9.55 20.25 10.75 20.5 12 20.5c5.523 0 10-4.253 10-9.5S17.523 2 12 2zm-5.5 13.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>
-  </button>
 </div>
 <a href="https://wa.me/8619867751727" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
-  <span class="whatsapp-tooltip">Chat on WhatsApp</span>
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="whatsapp-tooltip" aria-hidden="true">Chat on WhatsApp</span>
+  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
+</div>
+</footer>
 
-<script>
-function toggleWechat() { document.getElementById('wechatPopup').classList.toggle('open'); }
-function showPricing(tab,btn){
-  document.querySelectorAll('.pricing-panel').forEach(function(p){p.classList.remove('active');});
-  document.querySelectorAll('.service-tab').forEach(function(t){t.classList.remove('active');});
-  document.getElementById('panel-'+tab).classList.add('active');
-  (btn || document.querySelector('.service-tab[data-panel="'+tab+'"]')).classList.add('active');
-}
-function jumpToPanel(tab){
-  showPricing(tab);
-  document.getElementById('service-tabs').scrollIntoView({behavior:'smooth',block:'start'});
-}
-function setCurrency(cur,btn){
-document.querySelectorAll('.currency-tab').forEach(function(t){t.classList.remove('active');});
-btn.classList.add('active');
-var symbols={cny:'\u00a5',usd:'$',hkd:'HK$',eur:'\u20ac'};
-document.querySelectorAll('.curr-val').forEach(function(el){
-var val=el.getAttribute('data-'+cur);
-el.textContent=symbols[cur]+Number(val).toLocaleString();
-});
-}
-var obs = new IntersectionObserver(function(e) { e.forEach(function(x) { if (x.isIntersecting) x.target.classList.add('visible'); }); }, { threshold: 0.1 });
-document.querySelectorAll('.fade-up').forEach(function(el) { obs.observe(el); });
-var plane = document.createElement('div'); plane.className = 'plane-flyby'; plane.innerHTML = '&#x2708;&#xFE0F;'; document.body.appendChild(plane);
-const hamburger = document.getElementById('hamburger');
-const navLinks = document.getElementById('nav-links');
-if (hamburger) {
-  hamburger.addEventListener('click', () => { const o = navLinks.classList.toggle('open'); hamburger.classList.toggle('open', o); });
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); hamburger.classList.remove('open'); }));
-  document.addEventListener('click', e => { if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) { navLinks.classList.remove('open'); hamburger.classList.remove('open'); } });
-}
-</script>
+
+
+
 </body>
 </html>
