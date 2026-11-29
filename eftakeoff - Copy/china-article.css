@@ -1,0 +1,52 @@
+/* Original explanatory visuals for the China article. All values have text equivalents. */
+.china-story{--story-plum:#603B59;--story-ink:#202027;--story-pale:#F5EFF4;--story-line:#D6CDD4;--story-teal:#316A72;}
+.china-story .story-lead{font-size:1.2rem;line-height:1.75;}
+.china-story .story-label{font-size:.875rem;font-weight:700;letter-spacing:.035em;color:var(--story-plum);margin:0 0 .6rem;}
+.china-story .story-takeaway{background:var(--story-pale);border-radius:12px;padding:1.4rem 1.6rem;margin:2rem 0;}
+.china-story .story-takeaway p:first-child{margin-top:0;}.china-story .story-takeaway p:last-child{margin-bottom:0;}
+.china-story .story-jumps{position:static;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;padding:1rem 0;margin:1.75rem 0;background:none;border:0;box-shadow:none;backdrop-filter:none;}
+.china-story .story-jumps>span{flex-basis:100%;font-weight:700;font-size:1rem;}
+.china-story .story-jumps a{font-size:1rem;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.2em;}
+.china-story .story-section{margin:3rem 0;padding:0;}
+.china-story .story-section h2{font-size:1.6rem;line-height:1.35;color:var(--story-plum);margin:0 0 1rem;}
+.china-story .story-section h3,.china-story .story-checks h3{font-size:1.125rem;line-height:1.45;margin:0 0 .65rem;color:var(--story-ink);}
+.china-story .story-figure{padding:1.5rem;margin:1.5rem 0;border:1px solid var(--story-line);border-radius:12px;background:white;}
+.china-story .story-split-bar{display:flex;overflow:hidden;width:100%;height:2rem;border-radius:4px;margin:1.5rem 0 1rem;}
+.china-story .story-no-visit{background:var(--story-plum);}.china-story .story-visit{background:var(--story-teal);}
+.china-story .story-bar-labels{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:0 0 1.25rem;}
+.china-story .story-bar-labels dt{font-size:1.9rem;font-weight:700;color:var(--story-plum);line-height:1.2;}
+.china-story .story-bar-labels>div:last-child dt{color:var(--story-teal);}
+.china-story dd{margin:0;}.china-story .story-bar-labels dd{font-size:1rem;line-height:1.55;margin:.4rem 0 0;}
+.china-story figcaption{font-size:.925rem;line-height:1.65;color:#50505A;}
+.china-story .story-action{border-top:3px solid var(--story-plum);padding:1.2rem 0 0;margin:1.5rem 0;}
+.china-story .story-action p:last-child{margin-bottom:0;}
+.china-story blockquote{margin:.5rem 0 1rem;padding:0;font-size:1.15rem;line-height:1.75;color:var(--story-plum);}
+.china-story .story-stat-strip{display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:start;padding:1.4rem 0;margin:1.5rem 0;border-block:1px solid var(--story-line);}
+.china-story .story-big-number{font-size:clamp(2.25rem,6vw,3rem);font-weight:700;line-height:1.15;letter-spacing:-.03em;color:var(--story-plum);margin:0 0 .75rem;font-variant-numeric:tabular-nums;}
+.china-story .story-stat-strip p{margin:0;}.china-story .story-stat-strip .story-big-number{font-size:2.5rem;}
+.china-story .story-number-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin:1.5rem 0;}
+.china-story .story-number-card{min-width:0;border:1px solid var(--story-line);padding:1.35rem;border-radius:12px;margin:0;background:white;}
+.china-story .story-number-card p{font-size:1rem;line-height:1.65;}.china-story .story-number-card .story-big-number{font-size:3rem;line-height:1.15;margin:.75rem 0;}
+.china-story .story-number-card .story-label{font-size:.875rem;}.china-story .story-number-card h3{margin-bottom:.75rem;}
+.china-story .story-association{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1rem;align-items:center;text-align:center;margin-bottom:1rem;}
+.china-story .story-association>div{background:var(--story-pale);padding:1.1rem;border-radius:8px;}
+.china-story .story-association strong{display:block;line-height:1.45;font-size:1rem;}.china-story .story-association span{display:block;font-size:.925rem;line-height:1.5;margin-top:.5rem;}
+.china-story .story-association>p{font-size:.925rem;line-height:1.5;margin:0;}
+.china-story .story-checks{padding:1.35rem;border:1px solid var(--story-line);border-radius:12px;}
+.china-story .story-checks ul{margin:.75rem 0 0;}.china-story .story-checks li+li{margin-top:.75rem;}
+.china-story .story-role-grid{display:grid;grid-template-columns:1fr;gap:0;}.china-story .story-role-grid>div{padding:1.25rem 0;border-bottom:1px solid var(--story-line);}
+.china-story .story-role-grid p{margin:.5rem 0 0;}
+.china-story .story-note-template{padding:1.4rem 1.6rem;background:var(--story-pale);border-radius:12px;margin:1.75rem 0;}
+.china-story .story-note-template dl{margin:0;}.china-story .story-note-template dl>div{margin-top:1rem;}.china-story .story-note-template dt{font-weight:700;}.china-story .story-note-template dd{font-size:1rem;line-height:1.65;margin-top:.25rem;}
+.china-story .story-unknowns{margin:1.5rem 0;}.china-story .story-unknowns>div{border-bottom:1px solid var(--story-line);padding:1.2rem 0;}
+.china-story .story-unknowns dt{font-weight:700;color:var(--story-plum);font-size:1.125rem;line-height:1.5;}.china-story .story-unknowns dd{margin:.5rem 0 0;}
+.china-story .story-sources{margin:2.5rem 0;padding:1.25rem;border:1px solid var(--story-line);border-radius:10px;font-size:1rem;}
+.china-story .story-sources summary{cursor:pointer;font-weight:700;color:var(--story-plum);min-height:44px;align-content:center;line-height:1.6;}
+.china-story .story-sources summary:focus-visible{outline:3px solid var(--story-plum);outline-offset:4px;}
+.china-story .story-source-list{padding-left:1.3rem;}.china-story .story-source-list li{margin:1.25rem 0;line-height:1.65;}
+.china-story .story-companions{font-size:1rem;line-height:1.75;border-top:1px solid var(--story-line);padding-top:1.5rem;}
+@media print{.china-story h1,.china-story h2,.china-story h3{break-inside:avoid;break-after:avoid}}
+@media print{.china-story p{break-inside:avoid;margin-bottom:10px}.china-story .story-takeaway,.china-story .story-checks{break-inside:avoid}.china-story .story-takeaway{margin:1rem 0;padding:1rem}.china-story .story-figure{margin:1rem 0;padding:.8rem}.china-story figcaption{font-size:10.5pt;line-height:1.45}.china-story .story-bar-labels{margin-bottom:.75rem}.china-story .story-sources{border:0!important;padding:0!important}.china-story .story-sources h2{font-size:13pt;margin:0 0 .8rem}}
+@media print{.china-story .story-sources{margin:1.2rem 0;padding:.8rem}.china-story .story-sources p{font-size:10.5pt;line-height:1.4;margin:.6rem 0}.china-story .story-source-list li{margin:.75rem 0}.china-story .story-sources summary{font-size:11pt}.china-story .story-companions{margin:.6rem 0;padding-top:.75rem}}
+@media(max-width:650px){.china-story .story-number-pair{grid-template-columns:1fr}.china-story .story-stat-strip{grid-template-columns:1fr;gap:.5rem}.china-story .story-association{grid-template-columns:1fr}.china-story .story-figure,.china-story .story-number-card,.china-story .story-takeaway,.china-story .story-note-template{padding:1.1rem}.china-story .story-bar-labels{gap:1rem}.china-story .story-bar-labels dt{font-size:1.7rem}.china-story .story-section h2{font-size:1.45rem}}
+@media print{.china-story .story-jumps{display:none!important}.china-story .story-section{margin:1.3rem 0}.china-story .story-section h2{font-size:17pt}.china-story .story-lead{font-size:12pt;line-height:1.5}.china-story .story-figure,.china-story .story-number-card,.china-story .story-stat-strip,.china-story .story-note-template,.china-story .story-action,.china-story .story-role-grid>div,.china-story .story-unknowns>div{break-inside:avoid}.china-story .story-number-pair{grid-template-columns:1fr 1fr;break-inside:avoid}.china-story .story-association{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.china-story .story-figure{padding:1rem}.china-story .story-sources summary{min-height:0}.china-story .story-source-list li{font-size:10.5pt}.china-story .story-big-number{font-size:30pt}.china-story .story-companions{font-size:11pt}.china-story .story-figure,.china-story .story-takeaway,.china-story .story-number-card,.china-story .story-split-bar,.china-story .story-note-template{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
