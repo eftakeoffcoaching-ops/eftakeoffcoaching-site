@@ -585,3 +585,47 @@ html:not(.pricing-ready) #service-tabs,html:not(.pricing-ready) #currency-tabs{d
   .fade-up,.hero-word{opacity:1!important;transform:none!important;}
   .service-card:hover,.resource-card:hover,.who-card:hover,.btn-primary:hover,.whatsapp-float:hover,.wechat-float:hover{transform:none;}
 }
+
+/* Free ADHD education. These pages have no booking or purchase requirement. */
+.education-feature{padding:3rem 5%;background:#F5EFF4;}
+.education-feature h2,.education-feature h3,.education-card a,.education-feature>p>a,.reader-head>p>a,.reader-body a{color:#603B59;}
+.education-label{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#603B59;margin-bottom:.75rem;}
+.education-intro{max-width:760px;font-size:1.1rem;line-height:1.75;margin:1rem 0;}
+.education-reading-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:2rem 0;}
+.education-card{background:white;border:1px solid #D6CDD4;border-radius:16px;padding:1.75rem;min-width:0;}
+.education-card h3{font-size:1.35rem;line-height:1.35;margin-bottom:1rem;}
+.education-card p{font-size:1rem;line-height:1.75;color:var(--mid);}
+.education-card a{text-underline-offset:.2em;}
+.education-downloads{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;margin-top:1rem;}
+.education-downloads a,.education-text-link{display:inline-flex;align-items:center;min-height:44px;padding:.35rem 0;font-size:1rem;font-weight:500;}
+.education-pair-title{margin-top:2.5rem;font-size:1.5rem;}
+.education-note{background:#F5EFF4;border:1px solid #D6CDD4;border-radius:10px;padding:1.25rem;margin:1.5rem 0;}
+.education-note p+p{margin-top:.75rem;}
+.education-review-date{font-size:.9rem;color:var(--mid);}
+.education-sharing{padding:3rem 5%;max-width:1000px;}
+.education-sharing p{font-size:1rem;line-height:1.75;margin-top:1rem;}
+.education-quiet-link{font-size:.95rem;line-height:1.65;margin-top:2rem;}
+.education-quiet-link a{color:var(--teal-dark);text-underline-offset:.2em;}
+.research-reader{max-width:850px;margin:0 auto;padding:calc(var(--nav-height) + 2.5rem) 1.5rem 3rem;}
+.reader-head h1{font-size:clamp(2rem,4.2vw,2.8rem);line-height:1.2;margin:1rem 0;}
+.reader-subtitle{font-size:1.15rem;line-height:1.6;color:var(--mid);margin:1rem 0;}
+.reader-meta{font-size:.9rem;color:var(--mid);line-height:1.65;margin:1rem 0;}
+.reader-download a{display:inline-flex;align-items:center;min-height:44px;color:#603B59;font-weight:500;}
+.reader-body{font-size:1.1rem;line-height:1.8;overflow-wrap:anywhere;}
+.reader-body p,.reader-body ul,.reader-body ol{margin:1rem 0;}
+.reader-body ul,.reader-body ol{padding-left:1.5rem;}
+.reader-body section{padding:0;margin:2.5rem 0;}
+.reader-body h2{font-size:1.6rem;line-height:1.35;color:#603B59;margin:2.5rem 0 1rem;}
+.reader-body h3{font-size:1.25rem;line-height:1.4;color:#603B59;margin:1.75rem 0 .75rem;}
+.reader-contents{background:var(--cream);padding:1.25rem;border-radius:12px;margin:2rem 0;}
+.reader-contents h2{margin:0 0 1rem;}
+.reader-contents a{display:inline-block;padding:.3rem 0;}
+.reader-source-note{font-size:1rem;color:var(--mid);}
+.reader-related{margin-top:3rem;padding-top:.5rem;border-top:1px solid #D6CDD4;}
+.evidence-list{margin:2rem 0;}
+.evidence-list>div{padding:1.25rem 0;border-bottom:1px solid #D6CDD4;}
+.evidence-list dt{font-weight:700;color:#603B59;font-size:1.15rem;}
+.evidence-list dd{margin:.5rem 0 0;}
+#other-resource-title{margin-bottom:2rem;}
+@media(max-width:650px){.education-reading-grid{grid-template-columns:1fr}.education-card{padding:1.25rem}.research-reader{padding-left:1.25rem;padding-right:1.25rem}.reader-body{font-size:1rem}.reader-body h2{font-size:1.45rem}}
+@media print{.reading-page nav,.reading-page .skip-link,.reading-page footer,.reading-page .reader-related{display:none!important}.research-reader{max-width:none;padding:0}.reader-body{font-size:11pt;line-height:1.5}.reader-body section{margin:1rem 0}.reader-head h1{font-size:24pt}.reader-body h2{break-after:avoid}a{overflow-wrap:anywhere}}
